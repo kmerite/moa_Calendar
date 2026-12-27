@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "앱에서 구글 캘린더에 새로 넣은 일정에 구글 기본 알림이 붙으면 앱이 뗍니다.",
-  "apk": "moa-calendar-1.7.apk",
-  "sha256": "669c183e30f4f4656e4374649bc6977a4a872fc44615416fef38c2866b02d4c5"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "일정 상세에서 해마다 반복이 음력 기준인지 양력 기준인지 보여 줍니다.",
+  "apk": "moa-calendar-1.8.apk",
+  "sha256": "3f56b7d9aed8f5881c58c7b4d679bea1bd12c7354f1a340a19a642845068ea9f"
 }
