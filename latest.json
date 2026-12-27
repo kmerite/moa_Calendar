@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "달력에 음력이 표시되고, 일정을 매년(양력 또는 음력) 반복할 수 있습니다.",
-  "apk": "moa-calendar-1.5.apk",
-  "sha256": "31d80908d240abd2386b695314deff02010f2109f462ffd87b47bc1fdfef85a4"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "이름이 같은 일정을 하나로 묶어 보여줍니다. 위젯에 오늘 버튼이 생겼고, 음력은 날짜를 눌렀을 때만 보입니다.",
+  "apk": "moa-calendar-1.6.apk",
+  "sha256": "0b37175c62fd0b3020726c0b3f0eed55429f4b213bee9c64ee437ca3afa02105"
 }
