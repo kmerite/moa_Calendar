@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "위젯 배경의 불투명도를 조절할 수 있습니다.",
-  "apk": "moa-calendar-1.4.apk",
-  "sha256": "bb4bbd62ce7f2b84f64e1496256b2275652b7ae5c070437183de95a85d31707a"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "달력에 음력이 표시되고, 일정을 매년(양력 또는 음력) 반복할 수 있습니다.",
+  "apk": "moa-calendar-1.5.apk",
+  "sha256": "31d80908d240abd2386b695314deff02010f2109f462ffd87b47bc1fdfef85a4"
 }
