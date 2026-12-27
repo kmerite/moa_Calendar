@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "이름이 같은 일정을 하나로 묶어 보여줍니다. 위젯에 오늘 버튼이 생겼고, 음력은 날짜를 눌렀을 때만 보입니다.",
-  "apk": "moa-calendar-1.6.apk",
-  "sha256": "0b37175c62fd0b3020726c0b3f0eed55429f4b213bee9c64ee437ca3afa02105"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "앱에서 구글 캘린더에 새로 넣은 일정에 구글 기본 알림이 붙으면 앱이 뗍니다.",
+  "apk": "moa-calendar-1.7.apk",
+  "sha256": "669c183e30f4f4656e4374649bc6977a4a872fc44615416fef38c2866b02d4c5"
 }
